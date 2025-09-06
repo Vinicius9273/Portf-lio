@@ -1,74 +1,58 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" style="width:100%; height:100%;">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Página Principal</title>
-
-     <link rel="icon" href="./img/iconeSite.png">
-
-     <link rel="stylesheet" href="./css/styleIndex.css">
+    <title>Página principal</title>
+    <link rel="icon" href="./img/iconeSite.png">
+    <link rel="stylesheet" href="./css/styleIndex.css">
 </head>
-<body>
+<body style="background-image: url(./img/index/backIndex.jpg);background-repeat:no-repeat;background-size:cover; padding:0; margin:0;">
 
-<div class="parallax-window" data-parallax="scroll" data-image-src="/img/imgsBackground/background4.webp">
+    <main id="main" style="width:50%; height:50%; margin-left:16%; position:absolute;">
+        <img src="./img/index/me.jpeg" style="width:15%;position:absolute;margin-top:10%;margin-left:57%;border-radius:50%;">
+        <ul style="margin-left:40%; list-style:none; margin-top:30%;">
+            <li><button onClick="goAboutMe()" class="button" id="buttonAboutMe">About me</button></li>
+            <li><button onClick="goPortfolio()" class="button" id="buttonWorks">Activities</button></li>
+            <li><button onClick="goBlog()" class="button" id="buttonBlog">Highlights</button></li>
+            <div class="containerIconLinks" style="margin-top:5%;margin-left:10%;">
+                <a href="https://github.com/ViniciusdaS"><img src="./img/index/github.png" class="iconLink"></a>
+                <a href="https://www.instagram.com/txxeira_viniciuss?igsh=MWZxYmRlaDB3NDl3Ng=="><img src="./img/index/instagram.png" class="iconLink"></a>
+                <a href="https://www.linkedin.com/in/vinicius-teixeira-77732833b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><img src="./img/index/linkedin.png" class="iconLink"></a>
+            </div>
+        </ul>
+    </main>
 
-      <header>
-        <div id="containerTextoHeader">
-          <h1>Olá 👋 me chamo Vinicius, tenho 19 anos
-          e sou estudante de TI há dois anos, conheça a
-          seguir mais do meu portfólio.</h1>
-        </div>
+    <style>
+        .button{
+            border:solid;
+            border-radius:7px;
+            width:70%;height:70px;
+            margin-top:3%;
+            color:white;
+            background-color:blue;
+        }
+        .button:hover{
+            cursor:pointer;
+            border:solid;
+            margin-top:4%;
+        }
+        .iconLink{
+            width:10%;
+            padding:3%;
+        }
+    </style>
 
-        <div id="containerFoto">
-          <img src="/img/index/fotoMinha.png">
-        </div>
-      </header>   
-      
-      <main>
-        <div class="sobre" id="sobreMim">
-          <br><br><br><br><br><br>
-          <div style="margin-left: 10%;" class="containerSobre" id="containerSobreMim">
-            <h1>Comecei na área da ti como estudante no Senac
-              de São Leopoldo, onde comecei a cursar Técnico em
-              Desenvolvimento de Sistemas Bilíngue. Durante as 
-              aulas despertei bastante interesse pela área, quero
-              começar na área como desenvolvedor Frontend mas não 
-              pretendo ficar muito tempo em Frontend, me especializando
-              mais pra frente em Backend.
-            </h1>
-          </div>
-        </div>
-
-        <div class="sobre" id="sobreCurso">
-          <div class="containerSobre" id="containerSobreCurso">
-            <h1>Durante o curso trabalhei com o VS_Code,
-              um editor de código muito conhecido entre os
-              desenvolvedores e utilizei linguagens 
-              mais básicas e conhecidas como 
-              HTML, CSS, Javascript e Typescript para desenvolver
-              web-sites e api's que utilizavam principalmente Express.js
-              para suas rotas e protocolos http.
-            </h1>
-          </div>
-            <br><br>
-            <img style="padding-left: 15%;" class="icon" id="iconHTML" src="./img/index/icons/html.png">
-            <br><br><br><br>
-            <img style="padding-left: 15%;" class="icon" id="iconCSS" src="./img/index/icons/css.png">
-            <br><br><br><br>
-            <img style="padding-left: 15%;" class="icon" id="iconJavascript" src="./img/index/icons/js.png">
-            <br><br><br><br>
-            <img style="padding-left: 15%;" class="icon" id="iconTypescript" src="./img/index/icons/typescript.png">
-        </div>
-      </main>
-
-</div>
-
-      <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script>
-      <script src="./Parallax/jQuery.min.js"></script>
-      <script src="./Parallax/parallax.min.js"></script>
-      <script src="./Parallax/parallax.js"></script>
-
+    <script>
+        const goAboutMe = () => {
+            window.location.href = "./AboutMe.html"
+        }
+        const goPortfolio = () => {
+            window.location.href = "./conteudo.html"
+        }
+        const goBlog = () => {
+            window.location.href = "./blog.html"
+        }
+    </script>
 </body>
 </html>
